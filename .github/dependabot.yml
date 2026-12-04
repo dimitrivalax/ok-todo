@@ -4,6 +4,20 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    groups:
+      ionic:
+        patterns:
+          - "@ionic/*"
+      react-router:
+        patterns:
+          - "react-router"
+          - "react-router-dom"
+    ignore:
+      # @ionic/react-router requires react-router / react-router-dom >=6.4.0 <7
+      - dependency-name: "react-router"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "react-router-dom"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
