@@ -29,28 +29,28 @@ importers:
     dependencies:
       '@capacitor/android':
         specifier: ^8.6.3
-        version: 8.6.3(@capacitor/core@8.6.2)
+        version: 8.6.3(@capacitor/core@8.6.3)
       '@capacitor/app':
         specifier: ^8.1.2
-        version: 8.1.2(@capacitor/core@8.6.2)
+        version: 8.1.2(@capacitor/core@8.6.3)
       '@capacitor/core':
-        specifier: ^8.6.2
-        version: 8.6.2
+        specifier: ^8.6.3
+        version: 8.6.3
       '@capacitor/haptics':
         specifier: ^8.0.2
-        version: 8.0.2(@capacitor/core@8.6.2)
+        version: 8.0.2(@capacitor/core@8.6.3)
       '@capacitor/ios':
         specifier: ^8.6.2
-        version: 8.6.2(@capacitor/core@8.6.2)
+        version: 8.6.2(@capacitor/core@8.6.3)
       '@capacitor/keyboard':
         specifier: ^8.0.6
-        version: 8.0.6(@capacitor/core@8.6.2)
+        version: 8.0.6(@capacitor/core@8.6.3)
       '@capacitor/local-notifications':
         specifier: ^8.3.1
-        version: 8.3.1(@capacitor/core@8.6.2)
+        version: 8.3.1(@capacitor/core@8.6.3)
       '@capacitor/status-bar':
         specifier: ^8.0.4
-        version: 8.0.4(@capacitor/core@8.6.2)
+        version: 8.0.4(@capacitor/core@8.6.3)
       '@ionic/core':
         specifier: ^9.0.15
         version: 9.0.15
@@ -718,8 +718,8 @@ packages:
     engines: {node: '>=22.0.0'}
     hasBin: true
 
-  '@capacitor/core@8.6.2':
-    resolution: {integrity: sha512-UEb9crRuqEAe2Iu2eGOEuQ8rLQxpwg7ZZIpl17UJoytEpnV1e4oXXW0K7yYS2NsCOGmJjyLeKjNlgG7tkAoX8g==}
+  '@capacitor/core@8.6.3':
+    resolution: {integrity: sha512-WJ/DM2OTriEED5sI4jUyJU0NL3QJ/YenS2+SepW/nghMA5ixFJhm8NqGWdqDYYg+eRtJkjD8PcXtIxy4zTP0PA==}
 
   '@capacitor/haptics@8.0.2':
     resolution: {integrity: sha512-c2hZzRR5Fk1tbTvhG1jhh2XBAf3EhnIerMIb2sl7Mt41Gxx1fhBJFDa0/BI1IbY4loVepyyuqNC9820/GZuoWQ==}
@@ -5041,13 +5041,13 @@ snapshots:
 
   '@blazediff/core@1.9.1': {}
 
-  '@capacitor/android@8.6.3(@capacitor/core@8.6.2)':
+  '@capacitor/android@8.6.3(@capacitor/core@8.6.3)':
     dependencies:
-      '@capacitor/core': 8.6.2
+      '@capacitor/core': 8.6.3
 
-  '@capacitor/app@8.1.2(@capacitor/core@8.6.2)':
+  '@capacitor/app@8.1.2(@capacitor/core@8.6.3)':
     dependencies:
-      '@capacitor/core': 8.6.2
+      '@capacitor/core': 8.6.3
 
   '@capacitor/cli@8.6.2':
     dependencies:
@@ -5072,29 +5072,29 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@capacitor/core@8.6.2':
+  '@capacitor/core@8.6.3':
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
 
-  '@capacitor/haptics@8.0.2(@capacitor/core@8.6.2)':
+  '@capacitor/haptics@8.0.2(@capacitor/core@8.6.3)':
     dependencies:
-      '@capacitor/core': 8.6.2
+      '@capacitor/core': 8.6.3
 
-  '@capacitor/ios@8.6.2(@capacitor/core@8.6.2)':
+  '@capacitor/ios@8.6.2(@capacitor/core@8.6.3)':
     dependencies:
-      '@capacitor/core': 8.6.2
+      '@capacitor/core': 8.6.3
 
-  '@capacitor/keyboard@8.0.6(@capacitor/core@8.6.2)':
+  '@capacitor/keyboard@8.0.6(@capacitor/core@8.6.3)':
     dependencies:
-      '@capacitor/core': 8.6.2
+      '@capacitor/core': 8.6.3
 
-  '@capacitor/local-notifications@8.3.1(@capacitor/core@8.6.2)':
+  '@capacitor/local-notifications@8.3.1(@capacitor/core@8.6.3)':
     dependencies:
-      '@capacitor/core': 8.6.2
+      '@capacitor/core': 8.6.3
 
-  '@capacitor/status-bar@8.0.4(@capacitor/core@8.6.2)':
+  '@capacitor/status-bar@8.0.4(@capacitor/core@8.6.3)':
     dependencies:
-      '@capacitor/core': 8.6.2
+      '@capacitor/core': 8.6.3
 
   '@cypress/request@4.0.1':
     dependencies:
