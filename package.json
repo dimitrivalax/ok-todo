@@ -31,7 +31,7 @@
     "@ionic/react": "^9.0.15",
     "@ionic/react-router": "^9.0.15",
     "date-fns": "^4.4.0",
-    "i18next": "^27.2.10",
+    "i18next": "^27.2.12",
     "ionicons": "^8.1.1",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
